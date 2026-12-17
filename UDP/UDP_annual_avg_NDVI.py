@@ -11,7 +11,7 @@ import os
 import pathlib
 
 # Establish connection to OpenEO instance (note that authentication is not necessary to just build the UDP)
-connection = openeo.connect(url="openeo.terrascope.be")
+connection = openeo.connect("openeo.dataspace.copernicus.eu")
 
 # set up the UDP parameters
 param_geo = Parameter(
@@ -49,11 +49,11 @@ end = text_concat([add(param_year, 1), "01", "01"], separator="-")
 
 # get datacube of the single collections (1km up to 2019, 300m 2021 onwards)
 datacube1 = connection.load_collection(
-    "CGLS_NDVI_V3_GLOBAL", temporal_extent=[start, end], bands=["NDVI"]
+    "CLMS_NDVI_GLOBAL_1KM_10DAILY_V3", temporal_extent=[start, end], bands=["ndvi"]
 )
 
 datacube2 = connection.load_collection(
-    "CGLS_NDVI300_V2_GLOBAL", temporal_extent=[start, end], bands=["NDVI"]
+    "CLMS_NDVI_GLOBAL_300M_10DAILY_V3", temporal_extent=[start, end], bands=["ndvi"]
 )
 
 # masking to valid data and rescaling
