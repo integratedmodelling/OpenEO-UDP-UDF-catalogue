@@ -39,9 +39,9 @@
       "process_id": "load_collection",
       "arguments": {
         "bands": [
-          "NDVI"
+          "ndvi"
         ],
-        "id": "CGLS_NDVI_V3_GLOBAL",
+        "id": "CLMS_NDVI_GLOBAL_1KM_10DAILY_V3",
         "spatial_extent": null,
         "temporal_extent": [
           {
@@ -128,9 +128,9 @@
       "process_id": "load_collection",
       "arguments": {
         "bands": [
-          "NDVI"
+          "ndvi"
         ],
-        "id": "CGLS_NDVI300_V2_GLOBAL",
+        "id": "CLMS_NDVI_GLOBAL_300M_10DAILY_V3",
         "spatial_extent": null,
         "temporal_extent": [
           {
